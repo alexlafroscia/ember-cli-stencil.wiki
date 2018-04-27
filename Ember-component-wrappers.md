@@ -43,6 +43,8 @@ Say you want to use this component from Ember, binding an action to the `close` 
 
 In the above example, we show the modal when `modalVisible` is `true`, and are able to provide an action to the component that will be invoked when the `close` event is fired from Stencil (in this case, the action will set `modalVisible` back to `false`, thus closing the modal again).
 
+## On Ember 3.1+
+
 If you are on a later version of Ember (3.1 or higher), you have better support for custom events than earlier Ember versions and may not need the generated components. In that case, you can do something like this in your application instead:
 
 ```handlebars
