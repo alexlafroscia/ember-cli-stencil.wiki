@@ -1,0 +1,1 @@
+Besides making your Stencil components available to Ember, you can optionally allow the addon to generate an Ember component wrapper for each of your Stencil components. This allows you to work with Stencil components as if they were Ember components, as well as providing some glue for binding event listeners to Ember actions.
