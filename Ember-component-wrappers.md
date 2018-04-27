@@ -65,3 +65,5 @@ let app = new EmberApp(defaults, {
   }
 });
 ```
+
+On versions of Ember less than 3.1, the above `hbs` snippet will cause a Glimmer compilation error.
