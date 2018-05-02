@@ -49,7 +49,7 @@ If you are on a later version of Ember (3.1 or higher), you have better support 
 
 ```handlebars
 {{#if modalVisible}}
-  <os-modal title='Hello, world!' {{action (action (mut modalVisible) false)}}>
+  <os-modal title='Hello, world!' {{action (action (mut modalVisible) false) on='close'}}>
     This is inside the modal!
   </os-modal>
 {{/if}}
