@@ -23,3 +23,14 @@ export default App;
 ```
 
 `CustomEvents` will extend your app with a `customEvents` map built up dynamically based on your Stencil collection definitions.
+
+## When to use this feature
+
+If you want to be able to listen for custom events from Stencil without using the [generated Ember components][generated-ember-components] through the `{{action}}` modifier, then you'll need to leave this feature enabled.
+
+Note that you cannot place an `{{action}}` modifier directly on a custom element in Ember versions older than 3.1.
+
+## When to disable this feature
+
+- If you have no elements that emit custom events, then you can disable this feature.
+- If you have custom events in your components but always use the [generated Ember components][generated-ember-components] to bind to them, then you can disable this feature
